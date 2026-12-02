@@ -1,0 +1,16 @@
+{
+  "domain": "cawood_terminal",
+  "name": "Cawood Terminal",
+  "version": "0.2.0",
+  "dependencies": [
+    "http",
+    "frontend"
+  ],
+  "requirements": [],
+  "codeowners": [
+    "@Davorin940720"
+  ],
+  "documentation": "https://github.com/Davorin940720/csh-core-terminal#readme",
+  "config_flow": true,
+  "issue_tracker": "https://github.com/Davorin940720/csh-core-terminal/issues"
+}
